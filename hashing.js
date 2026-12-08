@@ -3,3 +3,6 @@ hashing is the process that coverts input data into a fixed size string using a 
 
 
 a process or technique of converting a value into unqiue size code for storing and accessing data quickly
+
+
+hahsing gives time complexity O(1) in most cases
