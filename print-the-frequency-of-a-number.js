@@ -18,3 +18,6 @@ for(let i = 0; i < arr.length;i++){
     map.set(arr[i])
   }
 }
+
+
+OUTPUT => 
