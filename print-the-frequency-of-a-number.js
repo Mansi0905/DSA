@@ -26,6 +26,8 @@ map.set(arr[i],(map.get(arr[i]),0)+1)
 
 //ANOTHER METHOD
 
+map.set(arr[i],(map.get(arr[i])|| 0)+1)  //agar i pehle se hai, to get se uski frequency laao and +1 krke return kro,, agar i pehle se nhi hai to 0 lo and usme +1 kro
+
 OUTPUT => 
 Map(8) {
   10 => 2,
