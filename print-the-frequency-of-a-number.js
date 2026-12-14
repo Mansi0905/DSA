@@ -1,4 +1,6 @@
 
+
+//ek number kitni bar ek array me aya ahi uniquely vo vount krn ahia
 map- key value pair  or   element-frequency pair
 
 
