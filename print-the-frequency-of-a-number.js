@@ -20,11 +20,11 @@ for(let i = 0; i < arr.length;i++){
 }
 
 
-//SHORTCUT METHOD
+//SHORTCUT METHOD 1
 
 map.set(arr[i],(map.get(arr[i]),0)+1)
 
-//ANOTHER METHOD
+//SHORTCUT METHOD 2
 
 map.set(arr[i],(map.get(arr[i])|| 0)+1)  //agar i pehle se hai, to get se uski frequency laao and +1 krke return kro,, agar i pehle se nhi hai to 0 lo and usme +1 kro
 
