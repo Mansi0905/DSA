@@ -12,4 +12,5 @@ mapping = it is a type of data structure, that is used to store the data in th e
 where key = unique
 and value =  duplicate
 
-let map= new Map()
+let map= new Map();
+let set  = new Set();
