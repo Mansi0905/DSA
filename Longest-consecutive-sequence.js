@@ -1,8 +1,5 @@
 //USING ARRAY_SORTING  => gives O(N log N)  so we not use
-/**
- * @param {number[]} nums
- * @return {number}
- */
+
 var longestConsecutive = function(nums) {
     nums.sort((a, b) => a - b)
     let longest = 0 ;
