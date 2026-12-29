@@ -20,10 +20,6 @@ var longestConsecutive = function(nums) {
 
 //USING SET ==> taki duplicate values automatically hat jaye and humari complexity O(N) aaye
 
-/**
- * @param {number[]} nums
- * @return {number}
- */
 var longestConsecutive = function(nums) {
     let set = new Set();
 
