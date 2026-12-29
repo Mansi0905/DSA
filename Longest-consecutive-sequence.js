@@ -30,7 +30,7 @@ var longestConsecutive = function(nums) {
     let longest = 0;
 
     for(let a of set){
-        if(!set.has(a-1)){
+        if(!set.has(a-1)){   // only begin with sequence start agar sequence ka element hi nhi hai to kyu aage badhe
             let currentNum = a;
             let length =1;
 
