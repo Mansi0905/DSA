@@ -16,3 +16,7 @@ var longestConsecutive = function(nums) {
     }
     return count;
 };
+
+
+//USING SET ==> taki duplicate values automatically hat jaye and humari complexity O(N) aaye
+
